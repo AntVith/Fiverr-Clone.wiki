@@ -18,4 +18,13 @@
 ## Profile Page
 ![Screen Shot 2023-01-24 at 2 06 20 PM](https://user-images.githubusercontent.com/81838299/214385876-439a1326-b634-4d4d-a64c-d1ceec2c163e.png)
 
+## Edit Service Modal
+![Screen Shot 2023-01-24 at 2 02 49 PM](https://user-images.githubusercontent.com/81838299/214386295-0db6aa32-8b22-417e-b7d7-0c050f4f343c.png)
+
+
+## Edit Booking Modal
+
+![Screen Shot 2023-01-24 at 2 02 49 PM](https://user-images.githubusercontent.com/81838299/214386306-60136a5a-26f9-4773-a4d6-e4b19e34fefe.png)
+
+
 
